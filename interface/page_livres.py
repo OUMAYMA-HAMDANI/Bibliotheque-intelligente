@@ -215,7 +215,7 @@ class PageLivres(ctk.CTkFrame):
     # POPUP RECHERCHER
     # ══════════════════════════════════════
     def popup_rechercher(self):
-        win = self._creer_popup("🔍 Rechercher un livre", "400x200")
+        win = self._creer_popup("🔍 Rechercher un livre", "450x320")
 
         ctk.CTkLabel(win, text="Mot clé de recherche :",
                      font=ctk.CTkFont(size=13),
